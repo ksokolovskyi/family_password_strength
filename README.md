@@ -1,5 +1,7 @@
 # Family Password Strength
 
+https://github.com/user-attachments/assets/32c37971-daf3-4431-b73b-998d28cd7381
+
 This demo is made with [Flutter][flutter].
 
 This project was inspired by the password strength indicator in the [Family App][family-app].
